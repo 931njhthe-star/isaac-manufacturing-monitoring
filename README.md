@@ -4,6 +4,7 @@
 
 - [프로젝트 홈 원본](index.md)
 - [공정별 설계](docs/process.md)
+- [폴더 구조와 연결 방식](docs/architecture.md)
 - [8주 계획](docs/plan.md)
 - [제조라인 통합관제 흐름도](isaac-manufacturing-orchestration.png)
 - [제조 셀 배치도](manufacturing-process-layout.png)

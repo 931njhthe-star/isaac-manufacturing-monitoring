@@ -12,6 +12,7 @@ layout: default
 | 문서 | 내용 |
 | --- | --- |
 | [공정별 설계]({{ '/docs/process.html' | relative_url }}) | 각 단계의 시작 조건, 완료 신호, 실패 처리 |
+| [폴더 구조와 연결 방식]({{ '/docs/architecture.html' | relative_url }}) | Isaac, 공정 제어, 비전 모델, 관제 간 역할과 연결 |
 | [8주 계획]({{ '/docs/plan.html' | relative_url }}) | 주차별 구현 목표와 검증 기준 |
 | [제조 셀 배치도]({{ '/manufacturing-process-layout.png' | relative_url }}) | 로봇팔, 카메라, 검사기, 컨베이어 및 AMR 배치 |
 | [12월 2주차 작업사항 발표 자료]({{ '/비전 통합관제 - 12월 2주차 작업사항.pptx' | relative_url | uri_escape }}) | 기존 기획과 작업 기록 |
