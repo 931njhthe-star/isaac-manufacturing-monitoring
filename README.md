@@ -2,6 +2,7 @@
 
 로봇팔 한 대의 빈피킹·가공·검사와 컨베이어·AMR 이송을 통합관제에 연결하는 8주 개인 프로젝트입니다.
 
+- [프로젝트 홈페이지 열기](https://931njhthe-star.github.io/isaac-manufacturing-monitoring/)
 - [프로젝트 홈 원본](index.md)
 - [공정별 설계](docs/process.md)
 - [폴더 구조와 연결 방식](docs/architecture.md)
